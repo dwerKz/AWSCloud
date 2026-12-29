@@ -42,4 +42,4 @@ retry as_role aws s3 cp "s3://${BUCKET}/flag.txt" - || die "the flag is still no
 log "4. The permissions boundary still holds"
 expect_denied as_role aws iam create-user --user-name "${PROBE_USER}"
 expect_denied as_role aws s3api list-buckets
-pause
+pause "$@"

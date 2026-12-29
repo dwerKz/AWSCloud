@@ -17,4 +17,4 @@ aws ec2 authorize-security-group-ingress --group-id "${SG_ID}" --protocol tcp --
 aws ec2 describe-security-groups --group-ids "${SG_ID}" --query 'SecurityGroups[0].IpPermissions'
 echo "Prowler, in another terminal (--scan-unused-services, the group is unattached):"
 echo "  prowler aws --region us-east-1 --scan-unused-services -c ec2_securitygroup_allow_ingress_from_internet_to_tcp_port_22"
-pause
+pause "$@"
