@@ -32,4 +32,4 @@ if ! aws s3api put-bucket-policy --bucket "${BUCKET}" --policy "${policy}"; then
 fi
 sleep 10
 log "Anonymous GET while exposed: HTTP $(http_code) (expected 200)"
-pause
+pause "$@"
