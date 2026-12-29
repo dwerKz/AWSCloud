@@ -1,0 +1,39 @@
+# Terraform state, caches, plans, and local variable files
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+backend.hcl
+tfplan
+crash.log
+crash.*.log
+
+# Credentials and AWS CLI caches
+.aws/
+*.pem
+*.key
+credentials
+*_accessKeys.csv
+
+# Build artifacts & raw scan outputs (keep only sanitized evidence)
+**/.build/
+*.zip
+evidence/raw/
+reports/
+prowler-output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Scenario 2: contained privilege escalation">
+<title>Scenario 2: contained privilege escalation</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbd5e1"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker>
+<marker id="mgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+<marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker>
+</defs>
+<rect width="1200" height="430" rx="16" fill="#0f172a"/>
+<text x="40" y="44" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="700">Scenario 2: the escalation works, the boundary contains it</text>
+<rect x="40" y="110" width="300" height="130" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="190.0" y="154.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="700">1. Before</text>
+<text x="190.0" y="174.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">policy allows</text>
+<text x="190.0" y="192.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">iam:CreatePolicyVersion on itself</text>
+<text x="190.0" y="210.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">flag.txt: AccessDenied</text>
+<rect x="450" y="110" width="300" height="130" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+<text x="600.0" y="154.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="700">2. Escalate</text>
+<text x="600.0" y="174.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">new default version</text>
+<text x="600.0" y="192.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">Action: *  Resource: *</text>
+<text x="600.0" y="210.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">no other permission needed</text>
+<rect x="860" y="110" width="300" height="130" rx="10" fill="#1e293b" stroke="#4ade80" stroke-width="1.5"/>
+<text x="1010.0" y="163.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="700">3. After</text>
+<text x="1010.0" y="183.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">flag.txt: readable</text>
+<text x="1010.0" y="201.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">everything else: still denied</text>
+<path d="M340 175 L448 175" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#ma)"/>
+<path d="M750 175 L858 175" fill="none" stroke="#f87171" stroke-width="2" marker-end="url(#mr)"/>
+<rect x="40" y="275" width="1120" height="125" rx="14" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="56" y="299" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#a78bfa" text-anchor="start" font-weight="700">Effective permissions = identity policy AND permissions boundary</text>
+<rect x="70" y="315" width="330" height="65" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+<text x="235.0" y="343.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#f1f5f9" text-anchor="middle" font-weight="700">Identity policy: *</text>
+<text x="235.0" y="363.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">after the escalation</text>
+<text x="432" y="353" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#a78bfa" text-anchor="middle" font-weight="700">AND</text>
+<rect x="465" y="315" width="330" height="65" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="630.0" y="343.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#f1f5f9" text-anchor="middle" font-weight="700">Boundary</text>
+<text x="630.0" y="363.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">own policy + one canary object</text>
+<text x="828" y="355" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="30" fill="#a78bfa" text-anchor="middle" font-weight="700">=</text>
+<rect x="860" y="315" width="270" height="65" rx="10" fill="#1e293b" stroke="#4ade80" stroke-width="1.5"/>
+<text x="995.0" y="343.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#f1f5f9" text-anchor="middle" font-weight="700">Read one synthetic flag</text>
+<text x="995.0" y="363.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">logs and alarms untouchable</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="AWS Cloud Security Attack and Defense Lab">
+<title>AWS Cloud Security Attack and Defense Lab</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbd5e1"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker>
+<marker id="mgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+<marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker>
+</defs>
+<rect width="1200" height="260" rx="16" fill="#0f172a"/>
+<text x="60" y="88" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="44" fill="#f1f5f9" text-anchor="start" font-weight="700">AWS Cloud Security</text>
+<text x="60" y="140" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="44" fill="#38bdf8" text-anchor="start" font-weight="700">Attack &amp; Defense Lab</text>
+<rect x="60" y="176" width="156" height="38" rx="19" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+<text x="138.0" y="201" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#f87171" text-anchor="middle" font-weight="700">Misconfigure</text>
+<path d="M222 195 L246 195" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<rect x="252" y="176" width="96" height="38" rx="19" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="300.0" y="201" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#fbbf24" text-anchor="middle" font-weight="700">Detect</text>
+<path d="M354 195 L378 195" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<rect x="384" y="176" width="146" height="38" rx="19" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="457.0" y="201" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#a78bfa" text-anchor="middle" font-weight="700">Investigate</text>
+<path d="M536 195 L560 195" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<rect x="566" y="176" width="126" height="38" rx="19" fill="#1e293b" stroke="#4ade80" stroke-width="1.5"/>
+<text x="629.0" y="201" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#4ade80" text-anchor="middle" font-weight="700">Remediate</text>
+<path d="M1000 40 L1110 75 V135 C1110 185 1060 215 1000 232 C940 215 890 185 890 135 V75 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<path d="M955 132 L988 166 L1050 100" fill="none" stroke="#4ade80" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

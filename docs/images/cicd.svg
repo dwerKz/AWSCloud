@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="CI/CD pipeline">
+<title>CI/CD pipeline</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbd5e1"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker>
+<marker id="mgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+<marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker>
+</defs>
+<rect width="1200" height="340" rx="16" fill="#0f172a"/>
+<text x="40" y="44" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="700">CI/CD: nothing deploys automatically</text>
+<rect x="40" y="100" width="250" height="140" rx="10" fill="#1e293b" stroke="#4ade80" stroke-width="1.5"/>
+<text x="165.0" y="140.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#f1f5f9" text-anchor="middle" font-weight="700">CI Validate</text>
+<text x="165.0" y="160.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">every push and PR</text>
+<text x="165.0" y="178.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">fmt, validate, pytest</text>
+<text x="165.0" y="196.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">ShellCheck, Checkov, Trivy</text>
+<text x="165.0" y="214.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">no AWS access</text>
+<rect x="330" y="100" width="250" height="140" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="455.0" y="149.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#f1f5f9" text-anchor="middle" font-weight="700">Terraform Plan</text>
+<text x="455.0" y="169.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">PR from this repo</text>
+<text x="455.0" y="187.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">read-only role</text>
+<text x="455.0" y="205.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">plan -lock=false</text>
+<rect x="620" y="100" width="250" height="140" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="745.0" y="149.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#f1f5f9" text-anchor="middle" font-weight="700">Deploy Lab</text>
+<text x="745.0" y="169.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">manual trigger</text>
+<text x="745.0" y="187.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">approval on lab-deploy</text>
+<text x="745.0" y="205.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">plan / apply / destroy</text>
+<rect x="910" y="100" width="250" height="140" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="1035.0" y="149.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#f1f5f9" text-anchor="middle" font-weight="700">Prowler</text>
+<text x="1035.0" y="169.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">manual, from main</text>
+<text x="1035.0" y="187.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">audit role</text>
+<text x="1035.0" y="205.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">fails on critical</text>
+<path d="M290 170 L328 170" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<path d="M580 170 L618 170" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<text x="600" y="285" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#cbd5e1" text-anchor="middle">Every third-party action is pinned to a commit SHA. AWS access uses GitHub OIDC with one exact subject per role.</text>
+</svg>

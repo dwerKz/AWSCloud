@@ -1,0 +1,61 @@
+# Manual only. Protect the "lab-deploy" GitHub Environment with a required reviewer.
+name: Deploy Lab
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: What to do
+        type: choice
+        options: [plan, apply, destroy]
+        default: plan
+
+permissions: {}
+
+concurrency:
+  group: lab-state
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    environment: lab-deploy
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      TF_VAR_alert_email: ${{ secrets.ALERT_EMAIL }}
+      TF_STATE_BUCKET: ${{ vars.TF_STATE_BUCKET }}
+      ACTION: ${{ inputs.action }}
+    defaults:
+      run:
+        working-directory: terraform/environments/lab
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+        with:
+          role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
+          aws-region: us-east-1
+          mask-aws-account-id: true
+      - uses: hashicorp/setup-terraform@dfe3c3f87815947d99a8997f908cb6525fc44e9e # v4.0.1
+        with:
+          terraform_version: "1.17.3"
+      - name: Init
+        run: |
+          terraform init -input=false \
+            -backend-config="bucket=$TF_STATE_BUCKET" -backend-config="key=lab/terraform.tfstate" \
+            -backend-config="region=us-east-1" -backend-config="encrypt=true" \
+            -backend-config="use_lockfile=true"
+      - name: Plan
+        if: env.ACTION != 'destroy'
+        run: terraform plan -input=false -out=tfplan
+      - name: Apply the plan above
+        if: env.ACTION == 'apply'
+        run: terraform apply -input=false tfplan
+      - name: Destroy (empties the log buckets)
+        if: env.ACTION == 'destroy'
+        run: |
+          terraform apply -input=false -auto-approve -var=force_destroy_log_buckets=true
+          terraform destroy -input=false -auto-approve -var=force_destroy_log_buckets=true

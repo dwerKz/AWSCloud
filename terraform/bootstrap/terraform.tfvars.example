@@ -1,0 +1,4 @@
+# Copy to terraform.tfvars (git-ignored).
+# Leave empty to create only the state bucket.
+github_sub_prefix   = "" # e.g. "repo:dwerKz@1234567/aws-cloud-security-lab@7654321"
+audit_principal_arn = ""

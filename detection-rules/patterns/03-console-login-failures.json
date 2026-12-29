@@ -1,0 +1,3 @@
+{
+  "filterPattern": "{ ($.eventName = \"ConsoleLogin\") && ($.errorMessage = \"Failed authentication\") }"
+}

@@ -1,0 +1,42 @@
+# Point-in-time assessment with the read-only audit role. Run it from main.
+name: Prowler Assessment
+
+on:
+  workflow_dispatch:
+    inputs:
+      upload_report:
+        description: Upload the report (it contains account details)
+        type: boolean
+        default: false
+
+permissions: {}
+
+jobs:
+  prowler:
+    if: vars.AWS_PROWLER_ROLE_ARN != ''
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+        with:
+          role-to-assume: ${{ vars.AWS_PROWLER_ROLE_ARN }}
+          aws-region: us-east-1
+          mask-aws-account-id: true
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: Install Prowler
+        run: pip install prowler==5.55.0
+      - name: Full report
+        run: prowler aws --region us-east-1 --scan-unused-services --ignore-exit-code-3 -M html csv -o prowler-output
+      - name: Upload report
+        if: inputs.upload_report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: prowler-report
+          path: prowler-output
+          retention-days: 3
+      - name: Fail on critical findings
+        run: prowler aws --region us-east-1 --scan-unused-services --severity critical -o prowler-gate

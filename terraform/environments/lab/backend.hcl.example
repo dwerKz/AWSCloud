@@ -1,0 +1,6 @@
+# Copy to backend.hcl (git-ignored), then: terraform init -backend-config=backend.hcl
+bucket       = "aws-sec-lab-tfstate-<ACCOUNT_ID>"
+key          = "lab/terraform.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true

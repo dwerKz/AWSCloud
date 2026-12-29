@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Detection paths">
+<title>Detection paths</title>
+<defs>
+<marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cbd5e1"/></marker>
+<marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker>
+<marker id="mgr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4ade80"/></marker>
+<marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#38bdf8"/></marker>
+<marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker>
+</defs>
+<rect width="1200" height="520" rx="16" fill="#0f172a"/>
+<text x="40" y="44" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#f1f5f9" text-anchor="start" font-weight="700">Three ways an action becomes an alert</text>
+<rect x="40" y="215" width="200" height="100" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="140.0" y="253.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#f1f5f9" text-anchor="middle" font-weight="700">AWS API call</text>
+<text x="140.0" y="273.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">recorded by</text>
+<text x="140.0" y="291.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">CloudTrail</text>
+<rect x="380" y="90" width="450" height="100" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+<text x="605.0" y="128.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#f1f5f9" text-anchor="middle" font-weight="700">EventBridge rules</text>
+<text x="605.0" y="148.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">who just changed this?</text>
+<text x="605.0" y="166.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">IAM, S3, security groups, trail, EC2, STS, GuardDuty</text>
+<path d="M240 265 L310 265 L310 140 L378 140" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<rect x="380" y="222" width="450" height="100" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+<text x="605.0" y="260.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#f1f5f9" text-anchor="middle" font-weight="700">Metric filters + alarms</text>
+<text x="605.0" y="280.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">did this happen N times?</text>
+<text x="605.0" y="298.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">failed logins, root use, AccessDenied bursts</text>
+<path d="M240 265 L310 265 L310 272 L378 272" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<rect x="380" y="354" width="450" height="100" rx="10" fill="#1e293b" stroke="#4ade80" stroke-width="1.5"/>
+<text x="605.0" y="392.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16" fill="#f1f5f9" text-anchor="middle" font-weight="700">Config, Security Hub, Access Analyzer</text>
+<text x="605.0" y="412.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">is it misconfigured right now?</text>
+<text x="605.0" y="430.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">public buckets, open SSH: review in the console</text>
+<path d="M240 265 L310 265 L310 404 L378 404" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<rect x="930" y="160" width="230" height="80" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="1045.0" y="196.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#f1f5f9" text-anchor="middle" font-weight="700">SNS email</text>
+<text x="1045.0" y="216.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">you investigate</text>
+<rect x="930" y="320" width="230" height="90" rx="10" fill="#1e293b" stroke="#f87171" stroke-width="1.5"/>
+<text x="1045.0" y="352.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#f1f5f9" text-anchor="middle" font-weight="700">Lambda</text>
+<text x="1045.0" y="372.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">reverts tagged S3 / SG</text>
+<text x="1045.0" y="390.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#cbd5e1" text-anchor="middle">rule events only</text>
+<path d="M830 140 L880 140 L880 185 L928 185" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<path d="M830 272 L880 272 L880 205 L928 205" fill="none" stroke="#cbd5e1" stroke-width="2" marker-end="url(#mg)"/>
+<path d="M830 165 L860 165 L860 365 L928 365" fill="none" stroke="#f87171" stroke-width="2" marker-end="url(#mr)"/>
+<text x="40" y="495" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#cbd5e1" text-anchor="start">Latency is not guaranteed and not measured yet: record it from your own runs.</text>
+</svg>

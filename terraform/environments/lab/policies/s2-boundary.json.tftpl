@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "SandboxCeilingIam",
+      "Effect": "Allow",
+      "Action": [
+        "iam:GetRole",
+        "iam:ListAttachedRolePolicies",
+        "iam:GetPolicy",
+        "iam:GetPolicyVersion",
+        "iam:ListPolicyVersions",
+        "iam:CreatePolicyVersion"
+      ],
+      "Resource": ["${role_arn}", "${policy_arn}"]
+    },
+    {
+      "Sid": "SandboxCeilingCanary",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "${canary_object_arn}"
+    }
+  ]
+}

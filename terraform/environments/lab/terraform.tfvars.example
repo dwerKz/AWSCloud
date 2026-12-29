@@ -1,0 +1,21 @@
+# Copy to terraform.tfvars (git-ignored) and set your email.
+alert_email = "you@example.com"
+
+# Cost-related defaults
+monthly_budget_limit_usd    = "15"
+enable_compute              = false
+enable_flow_logs            = false
+enable_guardduty            = true
+enable_config               = true
+config_record_all_resources = true
+enable_security_hub         = true
+enable_access_analyzer      = true
+enable_auto_remediation     = false
+remediation_dry_run         = true
+
+# Scenarios: enable one at a time
+enable_scenario_s1_canary_s3      = false
+enable_scenario_s2_iam_role       = false
+enable_scenario_s4_synthetic_user = false
+enable_scenario_s5_test_sg        = false
+enable_scenario_s7_decoy_trail    = false
